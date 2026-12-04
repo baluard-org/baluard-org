@@ -105,9 +105,7 @@
 
   .cl-full {
     text-align: center;
-    margin-top: 2rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--site-border-subtle);
+    margin-top: 1.75rem;
     font-size: 0.95rem;
   }
 
@@ -151,8 +149,13 @@
   }
 
   .cl-milestones {
-    margin-top: 2rem;
+    margin-top: 1.75rem;
     border-top: 1px solid var(--site-border-subtle);
+  }
+
+  #changelog-full[hidden] + .cl-milestones {
+    border-top: none;
+    margin-top: 0;
   }
 
   .cl-milestone {
