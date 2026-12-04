@@ -1,0 +1,45 @@
+<div class="changelog-container">
+  <a href="/" class="cl-back" id="changelog-back">&larr; Back to baluard.app</a>
+  <h1 class="cl-heading" data-i18n="changelog-title">Changelog</h1>
+  <p class="cl-sub" data-i18n="changelog-sub">Notable user-facing changes for every release, synced live from the source repository.</p>
+  <p id="changelog-loading" class="cl-status" data-i18n="changelog-loading">Loading the changelog from GitHub…</p>
+  <div id="changelog-error" class="cl-error" hidden>
+    <span data-i18n="changelog-error">Could not load the changelog from GitHub.</span>
+    <a href="https://github.com/baluard-org/baluard/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" data-i18n="changelog-error-link">Read it there instead &rarr;</a>
+  </div>
+  <div id="changelog-not-found" class="cl-error" hidden>
+    <span id="changelog-not-found-text" data-i18n="changelog-not-found">Release not found in the changelog.</span>
+    <a href="/changelog/" data-i18n="changelog-not-found-link">View all releases &rarr;</a>
+  </div>
+  <noscript>
+    <div class="cl-error">
+      JavaScript is off, so the live changelog cannot load.
+      <a href="https://github.com/baluard-org/baluard/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Read it on GitHub &rarr;</a>
+    </div>
+  </noscript>
+  <div id="changelog-versions" class="cl-releases" aria-live="polite"></div>
+  <p id="changelog-full" class="cl-full" hidden>
+    <a href="https://github.com/baluard-org/baluard/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" data-i18n="changelog-view-full">View the full changelog on GitHub &rarr;</a>
+  </p>
+  <div id="changelog-milestones" class="cl-milestones">
+    <article class="cl-milestone">
+      <div class="cl-milestone-row">
+        <span class="cl-date">2026-10-01</span>
+        <span class="cl-milestone-title" data-i18n="changelog-m1-title">First Beta.</span>
+      </div>
+    </article>
+    <article class="cl-milestone">
+      <div class="cl-milestone-row">
+        <span class="cl-date">2026-05-04</span>
+        <span class="cl-milestone-title" data-i18n="changelog-m2-title">The Baluard project begins.</span>
+      </div>
+    </article>
+  </div>
+  <div class="cl-source-card">
+    <p data-i18n="changelog-card-desc">Every release is built from the main <code>baluard</code> repository and documented in <code>CHANGELOG.md</code>.</p>
+    <div class="cl-source-actions">
+      <a href="https://github.com/baluard-org/baluard/releases" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="changelog-card-releases">GitHub Releases</a>
+      <a href="https://github.com/baluard-org/baluard/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" data-i18n="changelog-card-source">Source Changelog</a>
+    </div>
+  </div>
+</div>

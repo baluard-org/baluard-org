@@ -10,6 +10,33 @@
     pt: { latest: 'Mais recente' }
   };
 
+  function resolveSingleVersion() {
+    if (window.__baluardChangelogVersion) {
+      return window.__baluardChangelogVersion;
+    }
+    var match = window.location.pathname.match(/^\/changelog\/v?(\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?)\/?$/i);
+    if (match) { return match[1]; }
+    var params = typeof URLSearchParams !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    var q = params ? (params.get('version') || params.get('v')) : null;
+    if (q && /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?$/.test(q)) { return q; }
+    return null;
+  }
+
+  var singleVersion = resolveSingleVersion();
+  var isChangelogPage = Boolean(singleVersion) || /^\/changelog(\/|$)/.test(window.location.pathname);
+  if (!isChangelogPage) { return; }
+
+  if (singleVersion) {
+    var backLink = document.getElementById('changelog-back');
+    if (backLink) {
+      backLink.setAttribute('href', '/changelog/');
+      backLink.setAttribute('data-i18n', 'changelog-back-all');
+      backLink.textContent = '← All releases';
+    }
+    var milestones = document.getElementById('changelog-milestones');
+    if (milestones) { milestones.hidden = true; }
+  }
+
   function esc(s) {
     return s.replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
@@ -77,36 +104,65 @@
     return 0;
   }
 
-  // Keep the page light: render the newest 10 releases only, with the full
+  function renderSection(s, isLatest, linkVersion) {
+    var label = (LABELS[window.__baluardLang] || LABELS.en).latest;
+    var id = 'v-' + s.version.replace(/[^0-9A-Za-z.-]/g, '').replace(/\./g, '-');
+    var html = '<section class="cl-release" id="' + esc(id) + '">';
+    html += '<h2 class="cl-version">';
+    if (linkVersion) {
+      html += '<a class="cl-number cl-version-link" href="/changelog/' + encodeURIComponent(s.version) + '">' + esc(s.version) + '</a>';
+    } else {
+      html += '<span class="cl-number">' + esc(s.version) + '</span>';
+    }
+    if (isLatest) {
+      html += '<span class="cl-latest">' + esc(label) + '</span>';
+    }
+    if (s.date) {
+      html += '<span class="cl-date">' + esc(s.date) + '</span>';
+    }
+    html += '</h2>';
+    if (s.items.length) {
+      html += '<ul class="cl-items">';
+      s.items.forEach(function (item) { html += '<li>' + item + '</li>'; });
+      html += '</ul>';
+    }
+    html += '</section>';
+    return html;
+  }
+
+  // Keep the list page light: render the newest 10 releases only, with the full
   // history linked at the bottom.
   var MAX_RELEASES = 10;
 
   function render(parsed) {
     var mount = document.getElementById('changelog-versions');
-    var label = (LABELS[window.__baluardLang] || LABELS.en).latest;
-    var html = '';
-    var sorted = parsed.sections.slice().sort(compareSemverDesc);
-    sorted.slice(0, MAX_RELEASES).forEach(function (s, i) {
-      var id = 'v-' + s.version.replace(/[^0-9A-Za-z.-]/g, '').replace(/\./g, '-');
-      html += '<section class="cl-release" id="' + esc(id) + '">';
-      html += '<h2 class="cl-version"><span class="cl-number">' + esc(s.version) + '</span>';
-      if (i === 0) {
-        html += '<span class="cl-latest">' + esc(label) + '</span>';
-      }
-      if (s.date) {
-        html += '<span class="cl-date">' + esc(s.date) + '</span>';
-      }
-      html += '</h2>';
-      if (s.items.length) {
-        html += '<ul class="cl-items">';
-        s.items.forEach(function (item) { html += '<li>' + item + '</li>'; });
-        html += '</ul>';
-      }
-      html += '</section>';
-    });
     if (!parsed.sections.length) {
       throw new Error('no releases parsed from the changelog');
     }
+    var sorted = parsed.sections.slice().sort(compareSemverDesc);
+
+    if (singleVersion) {
+      var target = singleVersion.toLowerCase();
+      var matchIndex = -1;
+      for (var i = 0; i < sorted.length; i++) {
+        if (sorted[i].version.toLowerCase() === target) {
+          matchIndex = i;
+          break;
+        }
+      }
+      if (matchIndex === -1) {
+        var notFound = document.getElementById('changelog-not-found');
+        if (notFound) { notFound.hidden = false; }
+        return;
+      }
+      mount.innerHTML = renderSection(sorted[matchIndex], matchIndex === 0, false);
+      return;
+    }
+
+    var html = '';
+    sorted.slice(0, MAX_RELEASES).forEach(function (s, i) {
+      html += renderSection(s, i === 0, true);
+    });
     mount.innerHTML = html;
     var full = document.getElementById('changelog-full');
     if (full) { full.hidden = false; }

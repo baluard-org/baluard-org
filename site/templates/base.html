@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {%- set og_title = config.title -%}
   {%- set og_description = config.description -%}
-  {%- set og_url = current_url -%}
+  {%- set og_url = current_url | default(value=config.base_url ~ "/") -%}
   {%- if page -%}{%- set og_title = page.title | default(value=config.title) -%}{%- set og_description = page.description | default(value=config.description) -%}{%- set og_url = page.permalink -%}{%- endif -%}
   {%- if section -%}{%- set og_title = section.title -%}{%- set og_url = section.permalink -%}{%- endif %}
   <title>{{ og_title }}</title>
@@ -44,7 +44,8 @@
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/baluard-lock-l4-svg-64.png">
   <link rel="apple-touch-icon" href="/assets/baluard-lock-l4-svg-512.png">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="canonical" href="{{ og_url }}">
+  <link rel="canonical" id="canonical-link" href="{% block canonical_url %}{{ og_url }}{% endblock canonical_url %}">
+  {% block head_robots %}{% endblock head_robots %}
   <meta name="theme-color" content="#07090d">
   <meta name="color-scheme" content="dark">
 
@@ -734,7 +735,7 @@
     </div>
   </footer>
 
-  <script src="/assets/i18n.js?v=1795611313" defer></script>
+  <script src="/assets/i18n.js?v=1796398328" defer></script>
   {% block scripts %}{% endblock scripts %}
 </body>
 </html>

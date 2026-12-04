@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block head_robots %}
+<meta name="robots" content="noindex, follow">
+{% endblock head_robots %}
+
+{% block head_extra %}
+{% include "partials/changelog-styles.html" %}
+<style>
+  .not-found-container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 7rem;
+  }
+
+  .nf-code {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--site-accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.75rem;
+  }
+
+  .nf-heading {
+    font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    color: var(--site-text);
+  }
+
+  .nf-sub {
+    color: var(--site-text-secondary);
+    font-size: 1.02rem;
+    margin-bottom: 2rem;
+  }
+
+  html.cl-single-route .not-found-container {
+    display: none;
+  }
+
+  html:not(.cl-single-route) .changelog-container {
+    display: none;
+  }
+</style>
+<script>
+  (function () {
+    'use strict';
+    var match = window.location.pathname.match(/^\/changelog\/v?(\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?)\/?$/i);
+    var canonical = document.getElementById('canonical-link');
+    if (match) {
+      window.__baluardChangelogVersion = match[1];
+      document.documentElement.classList.add('cl-single-route');
+      if (canonical) {
+        canonical.setAttribute('href', '{{ config.base_url }}/changelog/');
+      }
+      document.title = 'Changelog ' + match[1] + ' | Baluard';
+    } else if (canonical) {
+      canonical.parentNode.removeChild(canonical);
+    }
+  })();
+</script>
+{% endblock head_extra %}
+
+{% block content %}
+<div class="not-found-container" id="page-404">
+  <div class="nf-code">404</div>
+  <h1 class="nf-heading">Page not found</h1>
+  <p class="nf-sub">The page you requested does not exist.</p>
+  <a href="/" class="btn btn-ghost btn-sm">&larr; Back to baluard.app</a>
+</div>
+{% include "partials/changelog-content.html" %}
+<script src="/assets/changelog.js?v=1796398328" defer></script>
+{% endblock content %}
