@@ -26,7 +26,8 @@ We read every message. Baluard is a small independent project, so please allow a
 
 ## Browser extension (Chrome, Firefox)
 
-- The extension needs the Baluard desktop app installed and running. It does nothing by itself: it talks to the app through a local channel on your machine. If the popup reports the app is missing, install or launch the desktop app first.
+- **With the Baluard desktop app (recommended):** On your own computer, the extension talks to the Baluard desktop app over a local channel. If the popup says the app is missing, install or launch the desktop app first.
+- **Standalone on a borrowed computer:** If you do not want to install the desktop app, choose **Use on a borrowed computer** in the extension to connect directly to your private GitHub vault. You can unlock it temporarily with a one-time approval from your phone or another enrolled device, or with your 24-word recovery phrase as a fallback.
 - Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/nmkmfkmdhbifkjdhioejeoegcjpaiijl) or [Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/baluard/). To run an unpacked build instead, follow the [extension README](https://github.com/baluard-org/baluard/tree/main/browser) in the source repository.
 
 ## Mobile (Android)
