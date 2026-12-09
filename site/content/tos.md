@@ -8,7 +8,7 @@ path = "tos"
 
 # Terms of service
 
-Effective date: November 3, 2026
+Effective date: December 8, 2026
 
 These terms govern your use of the Baluard website, software, and support channels. By using them, you agree to these terms. If you do not agree, do not use them. Baluard is pre-release software, so please read the sections on backups and warranties carefully.
 
@@ -38,6 +38,16 @@ We can add, change, suspend, or discontinue features, downloads, documentation, 
 
 Git providers, app stores, download hosts, operating systems, and other third-party services are independent from Baluard. Their terms and privacy policies apply. We are not responsible for their availability, security, acts, or omissions. A third party can suspend or restrict an account or service even when Baluard itself continues to work.
 
+## Baluard Fellowship subscription
+
+Baluard Fellowship is an optional auto-renewable subscription sold through the Apple App Store and Google Play. It unlocks verification codes (TOTP), vault sync to your own git repository, and shared vaults.
+
+- On Apple, the subscription is annual at $9.99 USD, or the local-currency equivalent shown at purchase. It renews automatically unless you cancel at least 24 hours before the end of the current period.
+- Payment is charged to your Apple ID account when you confirm the purchase. Renewals are charged within 24 hours before the new period starts.
+- Manage or cancel the subscription anytime in your App Store account settings. Removing the app does not cancel the subscription.
+- Refunds follow the store's policies and are requested through Apple or Google.
+- Baluard keeps working without the subscription: local storage of passwords, cards, identities, and notes stays free and unlimited.
+
 ## Support and security reports
 
 Support is provided on a reasonable-efforts basis through [support@baluard.app](mailto:support@baluard.app). We do not guarantee a response time or a resolution. Do not send passwords, recovery phrases, private keys, or vault exports.
@@ -54,7 +64,7 @@ You choose and use Baluard at your own risk. You are responsible for deciding wh
 
 To the maximum extent permitted by law, we are not liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, revenues, goodwill, data, access to accounts, or business opportunities, arising from or related to Baluard or these terms.
 
-To the maximum extent permitted by law, our total liability for all claims arising from or related to Baluard or these terms will not exceed the amount you paid us to use Baluard during the twelve months before the event giving rise to the claim. Baluard is currently provided without charge.
+To the maximum extent permitted by law, our total liability for all claims arising from or related to Baluard or these terms will not exceed the amount you paid us to use Baluard during the twelve months before the event giving rise to the claim.
 
 Nothing in these terms excludes or limits liability that cannot lawfully be excluded or limited.
 
