@@ -8,7 +8,7 @@ path = "privacy"
 
 # Privacy policy
 
-Effective date: November 3, 2026
+Effective date: December 9, 2026
 
 Baluard is designed so that your passwords, vault contents, and encryption keys stay on your devices. There is no Baluard account, cloud vault, analytics service, advertising tracker, or telemetry system. This policy explains the limited situations in which information is processed.
 
@@ -23,6 +23,7 @@ The browser extension reads the address of a page you visit to find matching log
 The software connects to external networks only for operations you configure or enable:
 
 - **Sync:** Sync is optional. If you enable it, your encrypted vault is stored in a git repository that you choose and control. Your git provider receives the encrypted files and technical metadata needed to operate that repository under its own privacy policy. We do not receive a copy.
+- **Peer-to-peer sync:** Optional direct device-to-device sync over `iroh` QUIC. The default relay and discovery services for these connections are operated by n0, the company behind the iroh library, not by us. When peer-to-peer sync is enabled, those services can see device identifiers, IP addresses, connection timing, and traffic sizes. Vault data is end-to-end encrypted and stays unreadable to them and to us.
 - **Update checks:** The desktop app can check GitHub Releases for software updates with jittered requests. This check is optional and you can disable it in settings.
 - **Website icons:** Favicon retrieval is disabled by default. If enabled in settings, the app connects directly to the domain of a saved entry to fetch its icon.
 - **Third-party distribution:** Downloads, source hosting, and store distribution can involve third parties such as GitHub, Google, or Mozilla. Those services can process technical information such as your IP address, device information, and download activity under their own policies.
