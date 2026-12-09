@@ -38,15 +38,15 @@ We can add, change, suspend, or discontinue features, downloads, documentation, 
 
 Git providers, app stores, download hosts, operating systems, and other third-party services are independent from Baluard. Their terms and privacy policies apply. We are not responsible for their availability, security, acts, or omissions. A third party can suspend or restrict an account or service even when Baluard itself continues to work.
 
-## Baluard Fellowship subscription
+## Baluard Supporter subscription
 
-Baluard Fellowship is an optional auto-renewable subscription sold through the Apple App Store and Google Play. It unlocks verification codes (TOTP), vault sync to your own git repository, and shared vaults.
+Baluard Supporter is an optional auto-renewable subscription sold through the Apple App Store and Google Play. It unlocks vault sync to your own git repository and shared vaults.
 
 - On Apple, the subscription is annual at $9.99 USD, or the local-currency equivalent shown at purchase. It renews automatically unless you cancel at least 24 hours before the end of the current period.
 - Payment is charged to your Apple ID account when you confirm the purchase. Renewals are charged within 24 hours before the new period starts.
 - Manage or cancel the subscription anytime in your App Store account settings. Removing the app does not cancel the subscription.
 - Refunds follow the store's policies and are requested through Apple or Google.
-- Baluard keeps working without the subscription: local storage of passwords, cards, identities, and notes stays free and unlimited.
+- Baluard keeps working without the subscription: local storage of passwords, cards, identities, and notes, plus verification codes, stays free and unlimited.
 
 ## Support and security reports
 
