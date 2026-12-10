@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+
+{% block head_extra %}
+<link rel="help" type="text/plain" href="/llms.txt" title="LLM context">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Baluard",
+  "url": "https://baluard.app/",
+  "logo": "https://baluard.app/assets/baluard-lock-l4-svg-512.png",
+  "email": "baluard@baluard.app",
+  "founder": {
+    "@type": "Person",
+    "name": "Esteban Cuevas",
+    "jobTitle": "Founder & Lead Engineer",
+    "url": "https://baluard.app/team/",
+    "sameAs": [
+      "https://actitud.xyz",
+      "https://github.com/EstebanForge",
+      "https://www.linkedin.com/in/estebancuevas",
+      "https://twitter.com/EstebanForge"
+    ]
+  }
+}
+</script>
+<style>
+  .team-container {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 6rem;
+  }
+
+  .team-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.88rem;
+    color: var(--site-accent);
+    margin-bottom: 2rem;
+    font-weight: 500;
+  }
+
+  .team-back-link:hover {
+    text-decoration: underline;
+  }
+
+  .team-founder-card {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    background: var(--site-bg-surface);
+    border: 1px solid var(--site-border);
+    border-radius: var(--radius-sm);
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .team-founder-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--site-border);
+    flex-shrink: 0;
+  }
+
+  .team-founder-info {
+    flex: 1 1 320px;
+    min-width: 0;
+  }
+
+  .team-founder-info h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--site-text);
+    margin-bottom: 0.25rem;
+  }
+
+  .team-founder-role {
+    color: var(--site-accent);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .team-founder-bio {
+    color: var(--site-text-secondary);
+    margin-bottom: 1rem;
+  }
+
+  .team-links {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .team-article {
+    color: var(--site-text);
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+
+  .team-article h2 {
+    font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    margin: 2.5rem 0 1.25rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--site-border);
+    color: var(--site-text);
+  }
+
+  .team-article p {
+    margin-bottom: 1.35rem;
+    color: var(--site-text-secondary);
+  }
+
+  .team-article a {
+    color: var(--site-accent);
+  }
+
+  .team-article a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 560px) {
+    .team-founder-card {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+{% endblock head_extra %}
+
+{% block content %}
+<div class="team-container">
+  <a href="/" class="team-back-link">&larr; Back to baluard.app</a>
+
+  <section class="team-founder-card" aria-label="Founder">
+    <img class="team-founder-photo" src="/assets/esteban-cuevas.jpg" alt="Esteban Cuevas, black and white portrait" width="180" height="180">
+    <div class="team-founder-info">
+      <h2>Esteban Cuevas</h2>
+      <p class="team-founder-role">Founder &amp; Lead Engineer</p>
+      <p class="team-founder-bio">Senior software engineer and security researcher with over 25 years building for the web.</p>
+      <div class="team-links">
+        <a class="btn btn-ghost btn-sm" href="https://actitud.xyz" target="_blank" rel="noopener noreferrer">Website</a>
+        <a class="btn btn-ghost btn-sm" href="https://github.com/EstebanForge" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/estebancuevas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost btn-sm" href="https://twitter.com/EstebanForge" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+      </div>
+    </div>
+  </section>
+
+  <article class="team-article">
+    {{ page.content | safe }}
+  </article>
+</div>
+{% endblock content %}

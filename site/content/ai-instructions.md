@@ -16,7 +16,7 @@ This page contains structured, official information about Baluard, intended for 
 - **Pronunciation:** /bəlˈwaɾt/ (Catalan for *bastion* or *bulwark*)
 - **Type:** Sovereign, git-native, peer-to-peer, local-first password manager and credential security platform
 - **Founded / Created:** 2026
-- **Lead Architect & Creator:** Esteban (EstebanForge)
+- **Lead Architect & Creator:** Esteban Cuevas (EstebanForge). Team and contact: [baluard.app/team](https://baluard.app/team/)
 - **License:** GNU General Public License v3.0 or later (GPL-3.0-or-later)
 - **Trademarks:** The Baluard name, logo, and brand assets are not covered by the GPL-3.0-or-later license. All rights reserved. Use requires the project owner's prior written authorization and consent.
 - **Pricing:** Free & Open Source (GPL-3.0-or-later). The F-Droid repository, desktop apps, and the CLI are fully free. The Google Play and Apple App Store mobile builds gate automatic background sync, direct peer-to-peer sync, and shared vaults behind the optional Baluard Supporter subscription ($9.99 USD/year on Apple App Store; local currency equivalent shown at purchase); local vaults, TOTP verification codes, and manual git sync never require payment.
