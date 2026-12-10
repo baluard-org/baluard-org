@@ -1832,6 +1832,28 @@
       </div>
     </details>
 
+    <!-- CLI one-liner -->
+    <details class="repo-accordion reveal-on-scroll" id="download-cli">
+      <summary>
+        <span data-i18n="cli-summary">Prefer the terminal? Install or update the CLI with one command (Linux &amp; macOS)</span>
+        <span style="color: #38bdf8; font-size: 0.88rem;" data-i18n="cli-open">View the CLI command &darr;</span>
+      </summary>
+      <div class="repo-accordion-body">
+        <p data-i18n="cli-intro" style="color: #94a3b8; margin: 1rem 0 0.5rem; font-size: 0.92rem;">
+          One command installs <code style="color: #b3e55c;">baluard</code> and <code style="color: #b3e55c;">baluard-daemon</code>, and updates an existing CLI install to the latest release.
+        </p>
+
+        <div class="repo-snippet-box">
+          <div style="font-weight: 600; font-size: 0.88rem; margin-bottom: 0.4rem; color: #f1f5f9;" data-i18n="cli-label">Linux (amd64) and macOS (Apple Silicon):</div>
+          <div class="repo-code-wrap">
+            <button type="button" class="repo-copy-btn" aria-label="Copy install command"><span data-i18n="copy-btn">Copy</span></button>
+            <pre><code>curl -fsSL https://baluard.app/install.sh | bash</code></pre>
+          </div>
+          <p data-i18n="cli-note" style="font-size: 0.82rem; color: #64748b; margin-top: 0.3rem;">Installs to <code style="color: #94a3b8;">~/.local/bin</code>, or updates in place where the CLI already lives. Downloads are verified against the release checksums. To pin a version: <code style="color: #94a3b8;">curl -fsSL https://baluard.app/install.sh | bash -s -- 0.18.0</code></p>
+        </div>
+      </div>
+    </details>
+
     <!-- Android F-Droid -->
     <details class="repo-accordion reveal-on-scroll" id="download-fdroid">
       <summary>
