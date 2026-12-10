@@ -98,5 +98,12 @@ case ":${PATH}:" in
   *) echo "baluard-install: NOTE ${target_dir} is not on your PATH; add it to use 'baluard' directly." ;;
 esac
 
+# The daemon binary changed; a systemd-managed daemon keeps running the old
+# code until the unit restarts. Never restart it from a piped script.
+if systemctl --user is-active baluard-daemon.service >/dev/null 2>&1; then
+  echo "baluard-install: NOTE the systemd user unit baluard-daemon.service is running; restart it to use the new daemon:"
+  echo "    systemctl --user restart baluard-daemon.service"
+fi
+
 echo "==> Installed baluard $("${target_dir}/baluard" --version 2>/dev/null || echo '(unknown)') to ${target_dir}"
 echo "    Run 'baluard --help' to get started. Re-run this command any time to update."
