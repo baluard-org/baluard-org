@@ -18,23 +18,11 @@ Email [support@baluard.app](mailto:support@baluard.app). One mailbox covers ever
 
 We read every message. Baluard is a small independent project, so please allow a few days for a reply.
 
-## Desktop app (Windows, macOS, Linux)
-
-- Downloads and release notes: [GitHub Releases](https://github.com/baluard-org/baluard/releases)
-- Linux packages: the signed apt, dnf, and Arch pacman repositories at [packages.baluard.app](https://packages.baluard.app) ([setup](/#download-repo))
-- Package signatures use the release key with fingerprint `2233 10EA BF1A B6FE E6BD DF3E 2A53 1D54 E6D7 4804`
-
 ## Browser extension (Chrome, Firefox)
 
 - **With the Baluard desktop app (recommended):** On your own computer, the extension talks to the Baluard desktop app over a local channel. If the popup says the app is missing, install or launch the desktop app first.
 - **Standalone on a borrowed computer:** If you do not want to install the desktop app, choose **Use on a borrowed computer** in the extension to connect directly to your private GitHub vault. You can unlock it temporarily with a one-time approval from your phone or another enrolled device, or with your 24-word recovery phrase as a fallback.
 - Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/nmkmfkmdhbifkjdhioejeoegcjpaiijl) or [Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/baluard/). To run an unpacked build instead, follow the [extension README](https://github.com/baluard-org/baluard/tree/main/browser) in the source repository.
-
-## Mobile (Android)
-
-- Install the APK from [GitHub Releases](https://github.com/baluard-org/baluard/releases)
-- F-Droid repository: add `https://packages.baluard.app/fdroid/repo/` under Settings > Repositories in F-Droid
-- iOS is not available yet
 
 ## Command line
 
