@@ -18,6 +18,8 @@ Email [support@baluard.app](mailto:support@baluard.app). One mailbox covers ever
 
 We read every message. Baluard is a small independent project, so please allow a few days for a reply.
 
+Two faster channels exist beside email. If you found a bug you can reproduce, open an issue on [GitHub](https://github.com/baluard-org/baluard/issues) so it lands straight in the queue the developers watch. To swap tips, setups, and feedback with other users, join the community at [r/Baluard](https://www.reddit.com/r/Baluard/). Keep anything private (accounts, vault details, security) out of both and use email instead.
+
 ## Browser extension (Chrome, Firefox)
 
 - **With the Baluard desktop app (recommended):** On your own computer, the extension talks to the Baluard desktop app over a local channel. If the popup says the app is missing, install or launch the desktop app first.
