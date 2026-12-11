@@ -18,7 +18,7 @@ Email [support@baluard.app](mailto:support@baluard.app). One mailbox covers ever
 
 We read every message. Baluard is a small independent project, so please allow a few days for a reply.
 
-Two faster channels exist beside email. If you found a bug you can reproduce, open an issue on [GitHub](https://github.com/baluard-org/baluard/issues) so it lands straight in the queue the developers watch. To swap tips, setups, and feedback with other users, join the community at [r/Baluard](https://www.reddit.com/r/Baluard/). Keep anything private (accounts, vault details, security) out of both and use email instead.
+Two faster channels exist beside email. Not sure whether a behavior is a bug? Ask in [GitHub Discussions](https://github.com/baluard-org/baluard/discussions) — no forms to fill, and the developers read it. Once a bug is confirmed and reproducible, open an [issue](https://github.com/baluard-org/baluard/issues) so it lands straight in the fix queue. To swap tips, setups, and feedback with other users, join the community at [r/Baluard](https://www.reddit.com/r/Baluard/). Keep anything private (accounts, vault details, security) out of all three and use email instead.
 
 ## Browser extension (Chrome, Firefox)
 
