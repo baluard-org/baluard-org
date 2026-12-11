@@ -20,12 +20,6 @@ We read every message. Baluard is a small independent project, so please allow a
 
 Two faster channels exist beside email. Not sure whether a behavior is a bug? Ask in [GitHub Discussions](https://github.com/baluard-org/baluard/discussions) — no forms to fill, and the developers read it. Once a bug is confirmed and reproducible, open an [issue](https://github.com/baluard-org/baluard/issues) so it lands straight in the fix queue. To swap tips, setups, and feedback with other users, join the community at [r/Baluard](https://www.reddit.com/r/Baluard/). Keep anything private (accounts, vault details, security) out of all three and use email instead.
 
-## Browser extension (Chrome, Firefox)
-
-- **With the Baluard desktop app (recommended):** On your own computer, the extension talks to the Baluard desktop app over a local channel. If the popup says the app is missing, install or launch the desktop app first.
-- **Standalone on a borrowed computer:** If you do not want to install the desktop app, choose **Use on a borrowed computer** in the extension to connect directly to your private GitHub vault. You can unlock it temporarily with a one-time approval from your phone or another enrolled device, or with your 24-word recovery phrase as a fallback.
-- Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/nmkmfkmdhbifkjdhioejeoegcjpaiijl) or [Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/baluard/). To run an unpacked build instead, follow the [extension README](https://github.com/baluard-org/baluard/tree/main/browser) in the source repository.
-
 ## Command line
 
 - `baluard --help` lists every command with its options
