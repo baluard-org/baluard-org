@@ -18,6 +18,8 @@ The desktop app, browser extension, mobile app, and CLI process the information 
 
 The browser extension reads the address of a page you visit to find matching logins. It sends the site address only to the Baluard software running on your own computer. It does not send browsing history or page contents to us.
 
+The Android app offers an optional accessibility fill fallback, off by default. When you accept its in-app disclosure and enable it in Android Accessibility settings, Baluard reads the app package name when the screen changes. When you tap the Baluard tile in Quick Settings, and again when it fills the login you choose, it reads the screen in front of you to find login fields and fill the entry you choose. Screen content is processed on your device and is not sent to us or anyone else. If you choose Autofill & save, the app stores the web address or app ID in that entry in your encrypted vault.
+
 ## Network connections and third-party services
 
 The software connects to external networks only for operations you configure or enable:
